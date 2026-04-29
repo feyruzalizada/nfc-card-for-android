@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">NfcCardEmulator</string>
+    <string name="card_desc">Visa</string>
+</resources>
